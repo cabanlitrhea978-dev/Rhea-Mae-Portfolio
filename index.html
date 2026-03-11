@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rhea Mae C. Daygam | UI/UX Designer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Noise Overlay -->
+  <div class="noise"></div>
+
+  <!-- Gradient Mesh Background -->
+  <div class="gradient-mesh">
+    <div class="mesh-gradient mesh-1"></div>
+    <div class="mesh-gradient mesh-2"></div>
+    <div class="mesh-gradient mesh-3"></div>
+    <div class="mesh-gradient mesh-4"></div>
+  </div>
+
+  <!-- Grid Lines -->
+  <div class="grid-lines"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursorBall">
+    <div class="cursor-ball"></div>
+  </div>
+  <div class="cursor" id="cursorOutline">
+    <div class="cursor-outline"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="navbar">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="#" class="logo">RMD</a>
+      <div class="nav-links hidden md:flex items-center gap-12">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#education" class="mobile-link">Education</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="max-w-7xl mx-auto w-full grid lg:grid-cols-2 gap-16 items-center">
+      <div class="order-2 lg:order-1">
+        <div class="text-reveal mb-4">
+          <span class="text-[var(--accent)] text-sm tracking-[0.3em] uppercase delay-1">UI/UX Designer</span>
+        </div>
+        <div class="text-reveal mb-6">
+          <span class="font-display text-6xl md:text-8xl font-light delay-2">Rhea Mae</span>
+        </div>
+        <div class="text-reveal mb-8">
+          <span class="font-display text-6xl md:text-8xl font-semibold delay-3 text-[var(--accent)]">C. Daygam</span>
+        </div>
+        <div class="text-reveal mb-10">
+          <span class="text-[var(--fg-muted)] text-lg md:text-xl leading-relaxed max-w-lg block delay-4">
+            Crafting meaningful digital experiences through thoughtful design, user research, and creative problem-solving.
+          </span>
+        </div>
+        <div class="text-reveal flex flex-wrap gap-6 mb-16">
+          <span class="delay-5">
+            <a href="#contact" class="magnetic-btn">
+              <span>Get In Touch</span>
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </span>
+        </div>
+        <div class="grid grid-cols-3 gap-8">
+          <div class="text-reveal">
+            <span class="stat-number delay-6" data-count="3">0</span>
+            <p class="text-[var(--fg-muted)] text-xs tracking-[0.2em] uppercase mt-2">Years</p>
+          </div>
+          <div class="text-reveal">
+            <span class="stat-number delay-7" data-count="25">0</span>
+            <p class="text-[var(--fg-muted)] text-xs tracking-[0.2em] uppercase mt-2">Projects</p>
+          </div>
+          <div class="text-reveal">
+            <span class="stat-number delay-8" data-count="15">0</span>
+            <p class="text-[var(--fg-muted)] text-xs tracking-[0.2em] uppercase mt-2">Clients</p>
+          </div>
+        </div>
+      </div>
+      <div class="order-1 lg:order-2 flex justify-center items-center relative">
+        <!-- Decorative Elements -->
+        <div class="floating-shape shape-ring" style="top: -50px; right: -100px;"></div>
+        <div class="floating-shape shape-dots" style="bottom: -30px; left: -80px;"></div>
+        <div class="floating-shape shape-lines" style="top: 50%; right: -60px;"></div>
+        
+        <div class="profile-wrapper">
+          <div class="profile-glow"></div>
+          <div class="profile-frame">
+            <div class="profile-inner">
+              <img src="https://z-cdn-media.chatglm.cn/files/19e0a5c5-c2b9-4fcc-a6dd-2a8fee455116.png?auth_key=1873209529-14e8d129c13c4edda294b449c5d0ed8b-0-258a0f70b9e24f1816263c93c452b446" 
+                   alt="Rhea Mae C. Daygam" 
+                   class="profile-image">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-container py-12 border-y border-[var(--border)]">
+    <div class="marquee">
+      <span class="marquee-item">UI Designer</span>
+      <span class="marquee-item">UX Researcher</span>
+      <span class="marquee-item">Creative Thinker</span>
+      <span class="marquee-item">Problem Solver</span>
+      <span class="marquee-item">UI Designer</span>
+      <span class="marquee-item">UX Researcher</span>
+      <span class="marquee-item">Creative Thinker</span>
+      <span class="marquee-item">Problem Solver</span>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20">
+      <div class="reveal-left">
+        <span class="section-label">Introduction</span>
+        <h2 class="section-title">
+          Personal<br>
+          <span class="text-[var(--accent)]">Information</span>
+        </h2>
+        <p class="text-[var(--fg-muted)] text-lg leading-relaxed mb-8">
+          I am a passionate UI/UX Designer with a keen eye for detail and a deep understanding of user-centered design principles. My approach combines creativity with analytical thinking.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <span class="px-5 py-2 border border-[var(--border)] text-sm text-[var(--fg-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-all cursor-default">Figma</span>
+          <span class="px-5 py-2 border border-[var(--border)] text-sm text-[var(--fg-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-all cursor-default">Adobe XD</span>
+          <span class="px-5 py-2 border border-[var(--border)] text-sm text-[var(--fg-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-all cursor-default">Sketch</span>
+          <span class="px-5 py-2 border border-[var(--border)] text-sm text-[var(--fg-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-all cursor-default">Prototyping</span>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="space-y-8">
+          <div class="glass-card p-8 flex items-start gap-6">
+            <div class="w-14 h-14 border border-[var(--border)] flex items-center justify-center flex-shrink-0">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-[var(--fg-muted)] text-xs tracking-[0.2em] uppercase mb-2">Full Name</p>
+              <p class="text-xl">Rhea Mae C. Daygam</p>
+            </div>
+          </div>
+          <div class="glass-card p-8 flex items-start gap-6">
+            <div class="w-14 h-14 border border-[var(--border)] flex items-center justify-center flex-shrink-0">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <div>
+              <p class="text-[var(--fg-muted)] text-xs tracking-[0.2em] uppercase mb-2">Profession</p>
+              <p class="text-xl">UI/UX Designer</p>
+            </div>
+          </div>
+          <div class="glass-card p-8 flex items-start gap-6">
+            <div class="w-14 h-14 border border-[var(--border)] flex items-center justify-center flex-shrink-0">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <p class="text-[var(--fg-muted)] text-xs tracking-[0.2em] uppercase mb-2">Location</p>
+              <p class="text-xl">Philippines</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section bg-[var(--bg-elevated)]">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-20 reveal">
+        <span class="section-label">Expertise</span>
+        <h2 class="section-title">
+          Skills & <span class="text-[var(--accent)]">Proficiency</span>
+        </h2>
+      </div>
+      
+      <div class="grid lg:grid-cols-2 gap-16">
+        <!-- Technical Skills -->
+        <div class="reveal-left">
+          <h3 class="font-display text-3xl mb-12 text-[var(--accent)]">Technical Skills</h3>
+          <div class="grid grid-cols-2 gap-8" id="techSkillsGrid">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="reveal-right">
+          <h3 class="font-display text-3xl mb-12 text-[var(--accent)]">Soft Skills</h3>
+          <div class="grid grid-cols-2 gap-4" id="softSkillsGrid">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-20">
+        <div class="reveal-left">
+          <span class="section-label">Background</span>
+          <h2 class="section-title">
+            Educational<br>
+            <span class="text-[var(--accent)]">Attainment</span>
+          </h2>
+          <p class="text-[var(--fg-muted)] text-lg leading-relaxed">
+            A solid educational foundation that has shaped my expertise in design and technology.
+          </p>
+        </div>
+        <div class="reveal-right">
+          <div class="timeline" id="timeline">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section bg-[var(--bg-elevated)]">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-20 reveal">
+        <span class="section-label">Portfolio</span>
+        <h2 class="section-title">
+          Featured <span class="text-[var(--accent)]">Projects</span>
+        </h2>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="projectsGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates" class="section">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-20 reveal">
+        <span class="section-label">Achievements</span>
+        <h2 class="section-title">
+          Certificates & <span class="text-[var(--accent)]">Awards</span>
+        </h2>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6" id="certificatesGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Willing Section -->
+  <section id="willing" class="section bg-[var(--bg-elevated)]">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-20 reveal">
+        <span class="section-label">Growth Mindset</span>
+        <h2 class="section-title">
+          Always <span class="text-[var(--accent)]">Evolving</span>
+        </h2>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-4" id="willingGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-20">
+        <div class="reveal-left">
+          <span class="section-label">Connect</span>
+          <h2 class="section-title">
+            Let's Work<br>
+            <span class="text-[var(--accent)]">Together</span>
+          </h2>
+          <p class="text-[var(--fg-muted)] text-lg leading-relaxed mb-12">
+            Have a project in mind? Let's create something amazing together. I'm always open to discussing new opportunities.
+          </p>
+          <div class="space-y-6 mb-12">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 border border-[var(--accent)] flex items-center justify-center">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <p class="text-[var(--fg-muted)] text-sm">Email</p>
+                <p>rhea.daygam@email.com</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 border border-[var(--accent)] flex items-center justify-center">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <p class="text-[var(--fg-muted)] text-sm">Location</p>
+                <p>Philippines</p>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--fg-muted)" stroke-width="1.5">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Dribbble">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--fg-muted)" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"></path>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Behance">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--fg-muted)" stroke-width="1.5">
+                <path d="M1 12h6.5a3.5 3.5 0 0 0 0-7H1v14h7a4 4 0 0 0 0-8"></path>
+                <path d="M15 7h6"></path>
+                <path d="M15 19c3.5 0 6-2.5 6-5.5S18.5 8 15 8c-3.5 0-6 2.5-6 5.5s2.5 5.5 6 5.5c2.5 0 4.5-1.5 5.5-3.5"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <form id="contactForm" class="glass-card p-10">
+            <div class="form-group">
+              <input type="text" class="form-input" id="name" placeholder=" " required>
+              <label class="form-label" for="name">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" class="form-input" id="email" placeholder=" " required>
+              <label class="form-label" for="email">Your Email</label>
+            </div>
+            <div class="form-group">
+              <input type="text" class="form-input" id="subject" placeholder=" ">
+              <label class="form-label" for="subject">Subject</label>
+            </div>
+            <div class="form-group">
+              <textarea class="form-input resize-none" id="message" rows="4" placeholder=" " required></textarea>
+              <label class="form-label" for="message">Your Message</label>
+            </div>
+            <button type="submit" class="magnetic-btn w-full justify-center">
+              <span>Send Message</span>
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 border-t border-[var(--border)] relative z-10">
+    <div class="max-w-7xl mx-auto px-10 flex flex-col md:flex-row items-center justify-between gap-6">
+      <p class="text-[var(--fg-muted)] text-sm">2024 Rhea Mae C. Daygam. All rights reserved.</p>
+      <a href="#" class="logo text-xl">RMD</a>
+      <p class="text-[var(--fg-muted)] text-sm">Designed with passion</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
